@@ -1,4 +1,4 @@
-# 📊 PhonePe Pulse Data Pipeline with MySQL
+
 
 This project extracts, transforms, and loads data from the **[PhonePe Pulse GitHub Repository](https://github.com/PhonePe/pulse)** into a **MySQL** database using Python. It covers **aggregated**, **map-based**, and **top** datasets related to transactions, users, and insurance across India.
 
@@ -132,16 +132,3 @@ def get_list_values(values):
    python main.py
    ```
 
----
-
-## 📌 Data Integrity
-
-Each table uses composite primary keys like `(state, year, quarter, type)` to ensure unique records.
-
----
-
-## 📜 License
-
-For educational purposes. Please credit if reused or published.
-
----
